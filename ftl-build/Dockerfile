@@ -12,7 +12,7 @@ ARG BATS_SUPPORT_VER=v0.3.0
 ARG BATS_ASSERT_VER=v2.2.4
 ARG BATS_FILE_VER=v0.4.0
 
-FROM alpine:3.24 AS base
+FROM alpine:3.25 AS base
 
 RUN apk add --no-cache \
         alpine-sdk \

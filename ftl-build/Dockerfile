@@ -2,7 +2,7 @@
 ARG readlineversion=8.3
 ARG termcapversion=1.3.1-patched
 ARG nettleversion=3.10.2
-ARG opensslversion=4.0.0
+ARG opensslversion=4.0.4
 ARG nghttp2version=1.69.0
 ARG nghttp3version=1.17.0
 ARG ngtcp2version=1.24.0
